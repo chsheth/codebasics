@@ -18,10 +18,11 @@ Keep `.env` out of git, since it holds your key.
 ## Run
 
 ```bash
-streamlit run app.py
+streamlit run app_v2.py   # latest version
+streamlit run app.py      # earlier version
 ```
 
-## Features
+## Features (`app_v2.py`)
 
 - Structured inputs: name, age group, goal, experience level, days per week, equipment and limitations
 - Day-by-day plan with exercises, sets, reps and rest
