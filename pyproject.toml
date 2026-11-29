@@ -1,0 +1,19 @@
+[project]
+name = "codebasics"
+version = "0.1.0"
+description = "Codebasics AI Engineering Cohort material and assignments"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "docling>=2.154.0",
+    "docling-hierarchical-pdf>=0.2.0",
+    "fastembed>=0.9.1",
+    "groq>=1.7.0",
+    "ipykernel>=7.4.0",
+    "numpy>=2.5.4",
+    "pandas>=3.1.1",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.0",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.67.0",
+]

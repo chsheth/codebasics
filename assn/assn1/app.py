@@ -42,7 +42,7 @@ fitness_goal=st.selectbox("Select your fitness goal", ['Build muscle', 'Lose fat
                                                        'Improve endurance'])
 experience_level=st.selectbox("Select your experience level", ['Beginner', 'Intermediate', 'Advanced'])
 days_per_week=st.slider("Select the number of days you are available to working out per week", 1, 7, 3) 
-equipment_access=st.multiselect('Select your equipment access', ['No equipment', 'Home dumbbells', 'Full gym'], 
+equipment_access=st.selectbox('Select your equipment access', ['No equipment', 'Home dumbbells', 'Full gym'], 
                                 default=['No equipment'])
 misc=st.text_input("Any injuries or limitations? (Optional - e.g., injuries, preferences, etc.)")
 
