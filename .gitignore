@@ -38,3 +38,9 @@ Office-Hours*/
 # AWS CLI installer
 aws/
 awscliv2.zip
+
+# CounselBot assignment materials (not for the public repo)
+assn/CounselBot_Assignment/Assignment_2_CounselBot_Legal_RAG.md
+assn/CounselBot_Assignment/CounselBot_Assignment.pdf
+assn/CounselBot_Assignment/veridian_legal_dataset/
+assn/CounselBot_Assignment/qdrant_storage/
